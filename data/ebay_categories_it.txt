@@ -1,0 +1,187 @@
+# eBay Italia - Categorie principali e sottocategorie
+# Formato: ID - Categoria > Sottocategoria
+# Fonte: ebay.it marketplace (EBAY_IT, site_id=101)
+
+# Auto e moto: ricambi e accessori (6000)
+6000 - Auto e moto: ricambi e accessori
+6028 - Auto e moto: ricambi e accessori > Accessori auto: interno
+6029 - Auto e moto: ricambi e accessori > Accessori auto: esterno
+33637 - Auto e moto: ricambi e accessori > Auto: ricambi
+10063 - Auto e moto: ricambi e accessori > Auto: tuning ed elaborazione
+179753 - Auto e moto: ricambi e accessori > Autoradio e monitor
+124458 - Auto e moto: ricambi e accessori > Carrozzeria e parafanghi
+33636 - Auto e moto: ricambi e accessori > GPS e navigatori satellitari
+10065 - Auto e moto: ricambi e accessori > Moto: accessori
+10066 - Auto e moto: ricambi e accessori > Moto: ricambi
+25622 - Auto e moto: ricambi e accessori > Pneumatici e cerchi
+7276 - Auto e moto: ricambi e accessori > Oli, fluidi e lubrificanti
+
+# Abbigliamento e accessori (11450)
+11450 - Abbigliamento e accessori
+11554 - Abbigliamento e accessori > Uomo: abbigliamento
+15724 - Abbigliamento e accessori > Donna: abbigliamento
+171146 - Abbigliamento e accessori > Uomo: scarpe
+3034 - Abbigliamento e accessori > Donna: scarpe
+4251 - Abbigliamento e accessori > Donna: borse
+2340 - Abbigliamento e accessori > Bambini e ragazzi
+175759 - Abbigliamento e accessori > Costumi e travestimenti
+
+# Casa, arredamento e bricolage (11700)
+11700 - Casa, arredamento e bricolage
+20571 - Casa, arredamento e bricolage > Arredamento
+38227 - Casa, arredamento e bricolage > Articoli per cucina e bar
+20697 - Casa, arredamento e bricolage > Bricolage e fai da te
+260 - Casa, arredamento e bricolage > Decorazioni e addobbi
+76256 - Casa, arredamento e bricolage > Forniture per pulizia
+16086 - Casa, arredamento e bricolage > Illuminazione da interno
+32852 - Casa, arredamento e bricolage > Illuminazione da esterno
+11738 - Casa, arredamento e bricolage > Tende e tendaggi
+20544 - Casa, arredamento e bricolage > Tappeti e moquette
+
+# Elettronica (293)
+293 - Elettronica
+58058 - Elettronica > TV, audio e video
+175672 - Elettronica > Telefonia fissa e mobile
+171485 - Elettronica > Tablet e eBook reader
+15032 - Elettronica > Informatica e tablet
+3270 - Elettronica > Videogiochi e console
+48446 - Elettronica > Fotografia e video
+14961 - Elettronica > Audio e Hi-Fi
+50570 - Elettronica > Navigatori GPS
+4827 - Elettronica > Batterie e alimentatori
+
+# Sport e viaggi (888)
+888 - Sport e viaggi
+1513 - Sport e viaggi > Ciclismo
+159043 - Sport e viaggi > Fitness, corsa e yoga
+36285 - Sport e viaggi > Camping e outdoor
+15273 - Sport e viaggi > Pesca
+159107 - Sport e viaggi > Palestra e body building
+159134 - Sport e viaggi > Calcio
+159135 - Sport e viaggi > Basket
+159136 - Sport e viaggi > Tennis e racchette
+159137 - Sport e viaggi > Nuoto e pallanuoto
+
+# Giardino e arredamento esterni (159912)
+159912 - Giardino e arredamento esterni
+29513 - Giardino e arredamento esterni > Arredamento da esterno
+181034 - Giardino e arredamento esterni > Attrezzi e prodotti per giardinaggio
+20542 - Giardino e arredamento esterni > Barbecue e accessori
+42230 - Giardino e arredamento esterni > Piscine e idromassaggio
+159895 - Giardino e arredamento esterni > Strutture e coperture
+
+# Commercio, ufficio e industria (12576)
+12576 - Commercio, ufficio e industria
+25298 - Commercio, ufficio e industria > Ristorazione e catering
+11804 - Commercio, ufficio e industria > Forniture per ufficio
+92074 - Commercio, ufficio e industria > Movimentazione materiali
+42898 - Commercio, ufficio e industria > Edilizia
+118810 - Commercio, ufficio e industria > Automazione industriale
+116917 - Commercio, ufficio e industria > CNC, metalworking e manifattura
+167098 - Commercio, ufficio e industria > Lavorazione del legno
+11815 - Commercio, ufficio e industria > Stampa e arti grafiche
+
+# Bellezza e salute (26395)
+26395 - Bellezza e salute
+11854 - Bellezza e salute > Cura del corpo e igiene
+31414 - Bellezza e salute > Cura dei capelli
+11851 - Bellezza e salute > Make-up
+36443 - Bellezza e salute > Profumi
+67588 - Bellezza e salute > Vitamine e integratori
+36447 - Bellezza e salute > Cura della pelle
+
+# Giocattoli e modellismo (220)
+220 - Giocattoli e modellismo
+2562 - Giocattoli e modellismo > Action figure
+19169 - Giocattoli e modellismo > Costruzioni
+2624 - Giocattoli e modellismo > Giochi da tavolo
+11731 - Giocattoli e modellismo > Giochi educativi
+2616 - Giocattoli e modellismo > Modellini
+222 - Giocattoli e modellismo > Peluche e orsacchiotti
+
+# Articoli per animali (1281)
+1281 - Articoli per animali
+20742 - Articoli per animali > Cani
+20737 - Articoli per animali > Gatti
+20755 - Articoli per animali > Pesci e acquari
+3082 - Articoli per animali > Uccelli
+20754 - Articoli per animali > Rettili e anfibi
+
+# Informatica (58058)
+58058 - Informatica
+175673 - Informatica > Computer desktop
+175672 - Informatica > Notebook e portatili
+171957 - Informatica > Tablet
+175698 - Informatica > Componenti e parti
+31530 - Informatica > Stampanti, scanner e forniture
+44980 - Informatica > Reti e connettività
+86722 - Informatica > Software
+
+# Collezionismo (1 )
+1 - Collezionismo
+13877 - Collezionismo > Cartoline
+2536 - Collezionismo > Fumetti
+11104 - Collezionismo > Figurine e album
+45100 - Collezionismo > Militaria
+562 - Collezionismo > Monete e banconote
+
+# Musica, CD e vinili (11233)
+11233 - Musica, CD e vinili
+
+# Film e DVD (11232)
+11232 - Film e DVD
+
+# Libri e riviste (267)
+267 - Libri e riviste
+
+# Infanzia e premaman (2984)
+2984 - Infanzia e premaman
+100223 - Infanzia e premaman > Passeggini e seggiolini
+20394 - Infanzia e premaman > Sicurezza per il bambino
+20400 - Infanzia e premaman > Giocattoli per il bagnetto
+66692 - Infanzia e premaman > Allattamento e pappa
+
+# Strumenti musicali (619)
+619 - Strumenti musicali
+3858 - Strumenti musicali > Chitarre e bassi
+180010 - Strumenti musicali > Pianoforti e tastiere
+180014 - Strumenti musicali > Batterie e percussioni
+180009 - Strumenti musicali > Fiati
+
+# Orologi e gioielli (281)
+281 - Orologi e gioielli
+14324 - Orologi e gioielli > Orologi da polso
+10290 - Orologi e gioielli > Gioielli
+10968 - Orologi e gioielli > Bigiotteria
+170940 - Orologi e gioielli > Orologi da tasca
+
+# Elettrodomestici (20710)
+20710 - Elettrodomestici
+20715 - Elettrodomestici > Piccoli elettrodomestici da cucina
+71262 - Elettrodomestici > Climatizzazione e riscaldamento
+20714 - Elettrodomestici > Aspirapolvere e pulizia pavimenti
+71264 - Elettrodomestici > Ferro da stiro e cura tessuti
+43523 - Elettrodomestici > Lavatrici e asciugatrici
+71260 - Elettrodomestici > Frigoriferi e congelatori
+
+# Prodotti per l'igiene e la salute (67588)
+67588 - Prodotti per l'igiene e la salute
+
+# Telefonia fissa e mobile (15032)
+15032 - Telefonia fissa e mobile
+9355 - Telefonia fissa e mobile > Cellulari e smartphone
+20349 - Telefonia fissa e mobile > Accessori cellulari e palmari
+3286 - Telefonia fissa e mobile > Telefoni fissi e accessori
+
+# Fotografia e video (625)
+625 - Fotografia e video
+31388 - Fotografia e video > Fotocamere digitali
+64353 - Fotografia e video > Videocamere
+15200 - Fotografia e video > Obiettivi e filtri
+64343 - Fotografia e video > Flash e accessori
+
+# Cucina: stoviglie e accessori (38227)
+38227 - Cucina: stoviglie e accessori
+
+# Viaggi (3252)
+3252 - Viaggi
