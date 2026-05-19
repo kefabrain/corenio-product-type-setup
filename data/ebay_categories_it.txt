@@ -185,3 +185,51 @@
 
 # Viaggi (3252)
 3252 - Viaggi
+
+# Videogiochi e console (1249)
+1249 - Videogiochi e console
+139973 - Videogiochi e console > Console
+139971 - Videogiochi e console > Videogiochi
+54968 - Videogiochi e console > Accessori per videogiochi
+171834 - Videogiochi e console > Giochi per PC
+
+# Arte e antiquariato (353)
+353 - Arte e antiquariato
+360 - Arte e antiquariato > Pittura
+4689 - Arte e antiquariato > Fotografia artistica
+10695 - Arte e antiquariato > Scultura
+37965 - Arte e antiquariato > Antiquariato
+
+# Francobolli (260)
+260 - Francobolli
+
+# Immobili (26281)
+26281 - Immobili
+15843 - Immobili > Vendita immobili
+15842 - Immobili > Affitti
+
+# Accessori: occhiali e lenti (2996)
+2996 - Abbigliamento e accessori > Occhiali da sole e da vista
+52364 - Abbigliamento e accessori > Cappelli, berretti e copricapi
+
+# Automobili (9801)
+9801 - Auto e moto: veicoli > Automobili
+6729 - Auto e moto: veicoli > Moto e scooter
+179680 - Auto e moto: veicoli > Camper e caravan
+
+# Smartwatch e wearable (13590)
+13590 - Telefonia fissa e mobile > Smartwatch e wearable
+
+# DJ e produzione musicale (183408)
+183408 - Strumenti musicali > DJ e produzione musicale
+16049 - Strumenti musicali > Archi
+
+# Droni (183452)
+183452 - Giocattoli e modellismo > Droni e quadricotteri
+2550 - Giocattoli e modellismo > Radiocomandati
+
+# Sport extra
+72116 - Sport e viaggi > Sport invernali
+159049 - Sport e viaggi > Sport acquatici
+1464 - Sport e viaggi > Golf
+26444 - Sport e viaggi > Biciclette
